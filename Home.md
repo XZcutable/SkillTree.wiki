@@ -1,1 +1,1 @@
-Currently, this mod is under development for 1.16.3. Wiki under construction as the mod is developed.
+Currently, this mod is under development for 1.16.4. Wiki under construction as the mod is developed. Everything here is subject to change.
